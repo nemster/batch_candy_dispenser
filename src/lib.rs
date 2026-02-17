@@ -93,7 +93,7 @@ mod batch_candy_dispenser {
             );
 
             self.bot_account.try_deposit_or_abort(
-                reddicks_fee_bucket.take(self.xrd_fee_amount),
+                xrd_fee_bucket.take(self.xrd_fee_amount),
                 None,
             );
 
